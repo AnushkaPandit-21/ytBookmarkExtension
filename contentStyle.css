@@ -1,0 +1,76 @@
+.yt-timestamp-bookmark-btn {
+  cursor: pointer;
+}
+
+.yt-timestamp-bookmark-list {
+  background-color: #181818;
+  color: #fff;
+  padding: 8px 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  font-family: Roboto, Arial, sans-serif;
+  font-size: 13px;
+}
+
+.yt-timestamp-bookmark-header {
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.yt-timestamp-bookmark-empty {
+  opacity: 0.7;
+}
+
+.yt-timestamp-bookmark-items {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.yt-timestamp-bookmark-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.yt-timestamp-bookmark-time {
+  background-color: #303030;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 2px 6px;
+  cursor: pointer;
+}
+
+.yt-timestamp-bookmark-time:hover {
+  background-color: #424242;
+}
+
+.yt-timestamp-bookmark-delete {
+  background: transparent;
+  border: none;
+  color: #aaa;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1;
+}
+
+.yt-timestamp-bookmark-delete:hover {
+  color: #fff;
+}
+
+.yt-timestamp-bookmark-marker {
+  position: absolute;
+  top: -2px;
+  width: 4px;
+  height: 8px;
+  background-color: #ffd54f;
+  border-radius: 2px;
+  transform: translateX(-50%);
+  cursor: pointer;
+  z-index: 1000;
+}
+

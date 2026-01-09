@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>YouTube Bookmarks</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 10px;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          sans-serif;
+        background: #121212;
+        color: #fff;
+        width: 280px;
+      }
+      h1 {
+        font-size: 15px;
+        margin: 0 0 8px;
+      }
+      #video-title {
+        font-size: 13px;
+        margin-bottom: 8px;
+        color: #ddd;
+      }
+      #bookmarks {
+        max-height: 260px;
+        overflow-y: auto;
+      }
+      .item {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 4px;
+      }
+      .time-btn {
+        background-color: #303030;
+        color: #fff;
+        border: none;
+        border-radius: 4px;
+        padding: 2px 6px;
+        cursor: pointer;
+        font-size: 12px;
+      }
+      .time-btn:hover {
+        background-color: #424242;
+      }
+      .delete-btn {
+        background: transparent;
+        border: none;
+        color: #aaa;
+        cursor: pointer;
+        font-size: 13px;
+      }
+      .delete-btn:hover {
+        color: #fff;
+      }
+      #empty {
+        opacity: 0.7;
+        font-size: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>YouTube Bookmarks</h1>
+    <div id="video-title"></div>
+    <div id="bookmarks"></div>
+    <div id="empty" style="display: none">No bookmarks for this video.</div>
+    <script src="popup.js"></script>
+  </body>
+  </html>
+
